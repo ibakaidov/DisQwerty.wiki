@@ -1,1 +1,1 @@
-Welcome to the DisQwerty wiki!
+Добро пожаловать в Вики по DisQwerty. Здесь вы найдете информацию о DisQwerty.
